@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Hostile &lt;b&gt;Blog&lt;/b&gt;</title>
+  <link>https://blog.example/</link>
+  <description>test</description>
+  <item>
+    <title>XSS &lt;img src=x onerror=alert(1)&gt; title</title>
+    <link>/posts/1</link>
+    <guid isPermaLink="false">post-1</guid>
+    <pubDate>Wed, 10 Dec 2026 10:00:00 GMT</pubDate>
+    <dc:creator>Mallory</dc:creator>
+    <content:encoded><![CDATA[<p>Hello <b>world</b><script>alert(1)</script><style>p{}</style></p><img src="https://cdn.example/1x1.gif" width="1" height="1"><a href="javascript:alert(1)">click</a><iframe src="https://evil.example"></iframe><img src="/images/hero.jpg" alt="Hero"><p onclick="steal()">tail</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>javascript link</title>
+    <link>javascript:alert(1)</link>
+    <guid isPermaLink="false">post-2</guid>
+    <pubDate>Wed, 10 Dec 2026 11:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>no date, data image</title>
+    <link>https://blog.example/posts/3</link>
+    <description>&lt;img src="data:image/png;base64,AAAA"&gt;plain &amp;amp; simple</description>
+  </item>
+</channel>
+</rss>

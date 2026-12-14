@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="html">Atom &amp;amp; Eve</title>
+  <link href="https://atom.example/"/>
+  <link rel="self" href="https://atom.example/feed.xml"/>
+  <icon>/favicon.png</icon>
+  <id>urn:uuid:60a76c80-d399-11d9-b93C-0003939e0af6</id>
+  <updated>2026-12-10T18:30:02Z</updated>
+  <entry>
+    <title>First entry</title>
+    <link rel="alternate" href="/2026/first"/>
+    <id>urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a</id>
+    <published>2026-12-09T18:30:02Z</published>
+    <updated>2026-12-10T18:30:02Z</updated>
+    <author><name>Eve</name></author>
+    <summary>Short summary</summary>
+    <content type="html">&lt;p&gt;Full &lt;em&gt;content&lt;/em&gt;&lt;/p&gt;&lt;figure&gt;&lt;img src="img/a.png" alt="A"&gt;&lt;/figure&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,1 @@
+{"version":"https://jsonfeed.org/version/1.1","title":"JSON Blog","home_page_url":"https://json.example/","feed_url":"https://json.example/feed.json","items":[{"id":"1","url":"https://json.example/1","title":"Hello","content_html":"<p>Hi <script>x</script>there</p>","date_published":"2026-12-10T10:00:00Z","image":"https://json.example/1.png","authors":[{"name":"Jay"}]}]}

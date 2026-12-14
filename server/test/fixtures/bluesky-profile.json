@@ -1,0 +1,9 @@
+{
+ "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+ "handle": "alice.test",
+ "displayName": "Alice",
+ "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+ "labels": [],
+ "followersCount": 10,
+ "description": "hi"
+}

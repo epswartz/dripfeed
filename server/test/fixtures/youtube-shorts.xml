@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?playlist_id=UUSHK8sQmJBp8GCxrOtXWBpyEA"/>
+ <id>yt:playlist:UUSHK8sQmJBp8GCxrOtXWBpyEA</id>
+ <title>Shorts</title>
+ <entry><id>yt:video:5shykyfmb28</id><yt:videoId>5shykyfmb28</yt:videoId><yt:channelId>UCK8sQmJBp8GCxrOtXWBpyEA</yt:channelId><title>short</title><link rel="alternate" href="https://www.youtube.com/shorts/5shykyfmb28"/><published>2015-05-04T00:01:27+00:00</published></entry>
+</feed>

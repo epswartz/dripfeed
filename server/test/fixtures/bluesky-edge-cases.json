@@ -1,0 +1,395 @@
+{
+ "feed": [
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/plain",
+    "cid": "bafyplain",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "hello 🌍 world",
+     "createdAt": "2026-12-10T10:00:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:00:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/facet",
+    "cid": "bafyfacet",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "read this: example.com/a-very-long-pa... ok",
+     "createdAt": "2026-12-10T10:01:00.000Z",
+     "facets": [
+      {
+       "index": {
+        "byteStart": 11,
+        "byteEnd": 40
+       },
+       "features": [
+        {
+         "$type": "app.bsky.richtext.facet#link",
+         "uri": "https://example.com/a-very-long-path/that/was/truncated"
+        }
+       ]
+      }
+     ]
+    },
+    "indexedAt": "2026-12-10T10:01:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/lying-facet",
+    "cid": "bafylying-facet",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "see example.com",
+     "createdAt": "2026-12-10T10:02:00.000Z",
+     "facets": [
+      {
+       "index": {
+        "byteStart": 4,
+        "byteEnd": 15
+       },
+       "features": [
+        {
+         "$type": "app.bsky.richtext.facet#link",
+         "uri": "https://evil.example/phish"
+        }
+       ]
+      }
+     ]
+    },
+    "indexedAt": "2026-12-10T10:02:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:bbbbbbbbbbbbbbbbbbbbbbbb/app.bsky.feed.post/reposted",
+    "cid": "bafyreposted",
+    "author": {
+     "did": "did:plc:bbbbbbbbbbbbbbbbbbbbbbbb",
+     "handle": "bob.test",
+     "displayName": "Bob",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "bob's post",
+     "createdAt": "2026-12-01T00:00:00.000Z"
+    },
+    "indexedAt": "2026-12-01T00:00:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   },
+   "reason": {
+    "$type": "app.bsky.feed.defs#reasonRepost",
+    "by": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.repost/rp1",
+    "cid": "bafyrp",
+    "indexedAt": "2026-12-10T10:03:00.000Z"
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/reply",
+    "cid": "bafyreply",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "a reply",
+     "createdAt": "2026-12-10T10:04:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:04:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   },
+   "reply": {
+    "root": {},
+    "parent": {}
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:hhhhhhhhhhhhhhhhhhhhhhhh/app.bsky.feed.post/hidden",
+    "cid": "bafyhidden",
+    "author": {
+     "did": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+     "handle": "hidden.test",
+     "displayName": "Hidden",
+     "labels": [
+      {
+       "src": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+       "uri": "at://did:plc:hhhhhhhhhhhhhhhhhhhhhhhh/app.bsky.actor.profile/self",
+       "val": "!no-unauthenticated",
+       "cts": "2026-01-01T00:00:00Z"
+      }
+     ]
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "from an opted-out author",
+     "createdAt": "2026-12-01T00:00:00.000Z"
+    },
+    "indexedAt": "2026-12-01T00:00:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   },
+   "reason": {
+    "$type": "app.bsky.feed.defs#reasonRepost",
+    "by": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "indexedAt": "2026-12-10T10:05:00.000Z"
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/rwm",
+    "cid": "bafyrwm",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "quote with media",
+     "createdAt": "2026-12-10T10:06:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:06:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": [],
+    "embed": {
+     "$type": "app.bsky.embed.recordWithMedia#view",
+     "media": {
+      "$type": "app.bsky.embed.images#view",
+      "images": [
+       {
+        "thumb": "https://cdn.bsky.app/t.jpg",
+        "fullsize": "https://cdn.bsky.app/f.jpg",
+        "alt": "cat",
+        "aspectRatio": {
+         "width": 4,
+         "height": 3
+        }
+       },
+       {
+        "thumb": "javascript:alert(1)",
+        "fullsize": "javascript:alert(1)",
+        "alt": "bad"
+       }
+      ]
+     },
+     "record": {
+      "record": {
+       "$type": "app.bsky.embed.record#viewRecord",
+       "uri": "at://did:plc:bbbbbbbbbbbbbbbbbbbbbbbb/app.bsky.feed.post/q1",
+       "cid": "bafyq",
+       "author": {
+        "did": "did:plc:bbbbbbbbbbbbbbbbbbbbbbbb",
+        "handle": "bob.test",
+        "displayName": "Bob",
+        "labels": []
+       },
+       "value": {
+        "$type": "app.bsky.feed.post",
+        "text": "quoted text",
+        "createdAt": "2026-12-09T00:00:00.000Z"
+       },
+       "indexedAt": "2026-12-09T00:00:00.000Z",
+       "embeds": [
+        {
+         "$type": "app.bsky.embed.external#view",
+         "external": {
+          "uri": "https://news.example/story",
+          "title": "Story",
+          "description": "desc",
+          "thumb": "https://cdn.bsky.app/ext.jpg"
+         }
+        }
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/quote-hidden",
+    "cid": "bafyquote-hidden",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "quoting someone opted out",
+     "createdAt": "2026-12-10T10:07:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:07:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": [],
+    "embed": {
+     "$type": "app.bsky.embed.record#view",
+     "record": {
+      "$type": "app.bsky.embed.record#viewRecord",
+      "uri": "at://did:plc:hhhhhhhhhhhhhhhhhhhhhhhh/app.bsky.feed.post/x",
+      "cid": "c",
+      "author": {
+       "did": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+       "handle": "hidden.test",
+       "displayName": "Hidden",
+       "labels": [
+        {
+         "src": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+         "uri": "at://did:plc:hhhhhhhhhhhhhhhhhhhhhhhh/app.bsky.actor.profile/self",
+         "val": "!no-unauthenticated",
+         "cts": "2026-01-01T00:00:00Z"
+        }
+       ]
+      },
+      "value": {
+       "text": "secret",
+       "createdAt": "2026-12-09T00:00:00.000Z"
+      },
+      "indexedAt": "2026-12-09T00:00:00.000Z"
+     }
+    }
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/quote-blocked",
+    "cid": "bafyquote-blocked",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "quoting a blocked post",
+     "createdAt": "2026-12-10T10:08:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:08:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": [],
+    "embed": {
+     "$type": "app.bsky.embed.record#view",
+     "record": {
+      "$type": "app.bsky.embed.record#viewBlocked",
+      "uri": "at://did:plc:bbbbbbbbbbbbbbbbbbbbbbbb/app.bsky.feed.post/y",
+      "blocked": true,
+      "author": {
+       "did": "did:plc:bbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+     }
+    }
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:aaaaaaaaaaaaaaaaaaaaaaaa/app.bsky.feed.post/future",
+    "cid": "bafyfuture",
+    "author": {
+     "did": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+     "handle": "alice.test",
+     "displayName": "Alice",
+     "avatar": "https://cdn.bsky.app/img/avatar/a.jpg",
+     "labels": []
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "text": "from the future",
+     "createdAt": "2099-01-01T00:00:00.000Z"
+    },
+    "indexedAt": "2026-12-10T10:09:00.000Z",
+    "replyCount": 1,
+    "repostCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "labels": []
+   }
+  }
+ ],
+ "cursor": "x"
+}

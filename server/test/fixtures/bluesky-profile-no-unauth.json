@@ -1,0 +1,13 @@
+{
+ "did": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+ "handle": "hidden.test",
+ "displayName": "Hidden",
+ "labels": [
+  {
+   "src": "did:plc:hhhhhhhhhhhhhhhhhhhhhhhh",
+   "uri": "at://did:plc:hhhhhhhhhhhhhhhhhhhhhhhh/app.bsky.actor.profile/self",
+   "val": "!no-unauthenticated",
+   "cts": "2026-01-01T00:00:00Z"
+  }
+ ]
+}

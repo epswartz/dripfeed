@@ -1,0 +1,180 @@
+{
+ "kind": "Listing",
+ "data": {
+  "after": null,
+  "children": [
+   {
+    "kind": "t3",
+    "data": {
+     "subreddit": "rust",
+     "name": "t3_self1",
+     "id": "aaa",
+     "permalink": "/r/rust/comments/self1/rust_you/",
+     "author": "ferris",
+     "created_utc": 1765360000.0,
+     "score": 10,
+     "num_comments": 2,
+     "over_18": false,
+     "spoiler": false,
+     "is_self": true,
+     "title": "Rust &amp; you: &lt;script&gt;alert(1)&lt;/script&gt;",
+     "selftext": "Body with **markdown** &amp; entities",
+     "url": "https://www.reddit.com/r/rust/comments/aaa/x/",
+     "link_flair_text": "Discussion"
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "subreddit": "rust",
+     "name": "t3_gal1",
+     "id": "aaa",
+     "permalink": "/r/rust/comments/gal1/g/",
+     "author": "ferris",
+     "created_utc": 1765360000.0,
+     "score": 10,
+     "num_comments": 2,
+     "over_18": false,
+     "spoiler": false,
+     "is_self": false,
+     "title": "gallery",
+     "selftext": "",
+     "url": "https://www.reddit.com/gallery/gal1",
+     "link_flair_text": null,
+     "is_gallery": true,
+     "gallery_data": {
+      "items": [
+       {
+        "media_id": "m1",
+        "caption": "first"
+       },
+       {
+        "media_id": "m2"
+       }
+      ]
+     },
+     "media_metadata": {
+      "m1": {
+       "status": "valid",
+       "e": "Image",
+       "s": {
+        "u": "https://preview.redd.it/m1.jpg?width=640&amp;s=abc",
+        "x": 640,
+        "y": 480
+       }
+      },
+      "m2": {
+       "status": "valid",
+       "e": "Image",
+       "s": {
+        "u": "https://preview.redd.it/m2.jpg?width=10&amp;s=def",
+        "x": 10,
+        "y": 10
+       }
+      }
+     }
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "subreddit": "rust",
+     "name": "t3_vid1",
+     "id": "aaa",
+     "permalink": "/r/rust/comments/vid1/v/",
+     "author": "ferris",
+     "created_utc": 1765360000.0,
+     "score": 10,
+     "num_comments": 2,
+     "over_18": false,
+     "spoiler": false,
+     "is_self": false,
+     "title": "video",
+     "selftext": "",
+     "url": "https://v.redd.it/vid1",
+     "link_flair_text": null,
+     "is_video": true,
+     "secure_media": {
+      "reddit_video": {
+       "fallback_url": "https://v.redd.it/vid1/DASH_720.mp4?source=fallback",
+       "width": 1280,
+       "height": 720,
+       "duration": 12
+      }
+     },
+     "preview": {
+      "images": [
+       {
+        "source": {
+         "url": "https://external-preview.redd.it/p.jpg?auto=webp&amp;s=1",
+         "width": 1280,
+         "height": 720
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "subreddit": "rust",
+     "name": "t3_xp1",
+     "id": "aaa",
+     "permalink": "/r/rust/comments/xp1/c/",
+     "author": "ferris",
+     "created_utc": 1765360000.0,
+     "score": 10,
+     "num_comments": 2,
+     "over_18": true,
+     "spoiler": true,
+     "is_self": false,
+     "title": "crosspost",
+     "selftext": "",
+     "url": "/r/programming/comments/orig/o/",
+     "link_flair_text": null,
+     "crosspost_parent_list": [
+      {
+       "subreddit": "programming",
+       "name": "t3_orig",
+       "permalink": "/r/programming/comments/orig/o/",
+       "author": "someone",
+       "created_utc": 1765300000.0,
+       "title": "original",
+       "selftext": "orig body",
+       "is_self": false,
+       "url": "https://blog.example/post",
+       "domain": "blog.example"
+      }
+     ]
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "subreddit": "rust",
+     "name": "t3_link1",
+     "id": "aaa",
+     "permalink": "/r/rust/comments/link1/l/",
+     "author": "ferris",
+     "created_utc": 1765360000.0,
+     "score": 10,
+     "num_comments": 2,
+     "over_18": false,
+     "spoiler": false,
+     "is_self": false,
+     "title": "link",
+     "selftext": "",
+     "url": "javascript:alert(1)",
+     "link_flair_text": null
+    }
+   },
+   {
+    "kind": "t1",
+    "data": {
+     "body": "a comment, not a post"
+    }
+   }
+  ]
+ }
+}
