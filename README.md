@@ -1,5 +1,12 @@
-# dripfeed
+# dripfeed v3
 
-This is a site which enables healthier, more deliberate browsing of BlueSky. It displays posts from a list of followed accounts one at a time, in ascending chronological order. Once you swipe, you'll never see the post again. This means that you will eventually get caught up, and have no more BlueSky to read.
+One calm, chronological, single-column feed merged from Bluesky profiles, YouTube
+channels, subreddits and custom RSS/Atom feeds, with limited scrollback and saved posts.
 
-Visit https://epswartz.github.io/dripfeed on mobile to use the broswer.
+- `web/` — React + Vite frontend. `cd web && npm ci && npm run dev` (fake API by default).
+- `server/` — Hono + Better Auth + Drizzle/SQLite. `cd server && npm install && npm run dev` (:8787).
+  Run both and set `VITE_API=http` to use the real server through Vite's proxy.
+- `shared/types.ts` — the API contract.
+- `docs/` — [architecture](docs/ARCHITECTURE.md), [backend decisions](docs/BACKEND.md),
+  [launch checklist](docs/launch/CHECKLIST.md).
+- `legacy/` — the v1 Bluesky-only static app.

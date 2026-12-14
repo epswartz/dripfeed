@@ -17,7 +17,7 @@ export interface Source {
    *  - bluesky: DID (did:plc:...) — handles change, DIDs don't
    *  - youtube: channel id (UC...)
    *  - reddit:  subreddit name without "r/" (lowercased)
-   *  - rss:     absolute https feed URL
+   *  - rss:     absolute http(s) feed URL
    */
   identifier: string;
   displayName: string;
@@ -91,9 +91,11 @@ export interface ProfileSettings {
  * watermark, so adding a new source doesn't re-show or hide other sources' posts.
  */
 export interface FeedResponse {
-  items: FeedItem[]; // ascending by publishedAt
+  /** Ascending by the server's order key (≈ publishedAt; late-arriving items sort by first-seen so they are never hidden behind a watermark). */
+  items: FeedItem[];
   /** The last `scrollback` already-read items, for scrolling up. Ascending. */
   history: FeedItem[];
+  /** True when there are no unread items beyond those in `items`. */
   caughtUp: boolean;
   /** Per-source fetch failures, so the UI can show "couldn't reach r/foo". */
   errors: { sourceId: string; message: string }[];
@@ -101,7 +103,13 @@ export interface FeedResponse {
 
 /* ---------- HTTP API (all JSON, all under /api, cookie session auth) ----------
  *
- * GET    /api/me                         -> { user: { id, email } , settings: ProfileSettings } | 401
+ * Every non-GET request must send `X-Dripfeed-Client: web` and a trusted Origin (CSRF).
+ * Errors are `ApiErrorBody`.
+ *
+ * POST   /api/auth/sign-up  CredentialsRequest -> MeResponse   (409 if taken)
+ * POST   /api/auth/sign-in  CredentialsRequest -> MeResponse   (401 on bad credentials)
+ * POST   /api/auth/sign-out                -> 204
+ * GET    /api/me                         -> MeResponse | 401
  * PATCH  /api/me/settings   ProfileSettings (partial) -> ProfileSettings
  *
  * GET    /api/sources                    -> Source[]
@@ -110,21 +118,29 @@ export interface FeedResponse {
  * DELETE /api/sources/:id                -> 204
  *
  * GET    /api/feed?limit=20              -> FeedResponse
- * POST   /api/feed/read     { itemId }   -> 204   (marks item + everything older from that source as read)
+ * POST   /api/feed/read     ReadRequest  -> 204   (marks each item + everything older from its source as read)
  *
  * GET    /api/saves                      -> SavedItem[]  (newest saved first)
- * POST   /api/saves         { item: FeedItem } -> SavedItem   (server re-validates / re-fetches; never trusts client HTML)
+ * POST   /api/saves         SaveRequest  -> SavedItem   (server stores its own copy; client content is ignored)
  * DELETE /api/saves/:itemId              -> 204
- *
- * Auth endpoints are owned by the auth library chosen in server/ (see docs/ARCHITECTURE.md).
  */
 export interface AddSourceRequest {
   kind: SourceKind;
   input: string;
 }
-export interface ReadRequest {
-  itemId: string;
-}
+export type ReadRequest = { itemId: string } | { itemIds: string[] }; // itemIds: 1–100
 export interface SaveRequest {
-  item: FeedItem;
+  item: Pick<FeedItem, "id">; // only the id is read
+}
+export interface MeResponse {
+  user: { id: string; email: string };
+  settings: ProfileSettings;
+}
+export interface CredentialsRequest {
+  email: string;
+  password: string;
+}
+export interface ApiErrorBody {
+  error: string;
+  code?: string;
 }
